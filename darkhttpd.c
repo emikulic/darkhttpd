@@ -1700,7 +1700,8 @@ static void default_reply(struct connection *conn,
     rfc1123_date(date, now);
 
     conn->reply_length = xasprintf(&(conn->reply),
-     "<!DOCTYPE html><html><head><title>%d %s</title></head><body>\n"
+     "<!DOCTYPE html><html><head><title>%d %s</title>\n"
+     "<meta name=\"color-scheme\" content=\"light dark\"></head><body>\n"
      "<h1>%s</h1>\n" /* errname */
      "%s\n" /* reason */
      "<hr>\n"
